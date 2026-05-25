@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.lbug/
+*.lbug
+nodelist.parquet
+edgelist.parquet
+nodelist_kcore.csv
+planted_kcore_by_year.csv
+planted_kcore_by_year_wcc.csv
+slurm-*.out
+smoke_test_*.out
